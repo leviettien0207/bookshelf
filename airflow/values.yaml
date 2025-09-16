@@ -1,0 +1,49 @@
+web:
+  enabled: true
+
+dags:
+  gitSync:
+    enabled: true
+    repo: git@github.com:leviettien0207/bookshelf.git
+    branch: main
+    subPath: "airflow/dags"
+    sshKey: |-
+      -----BEGIN {OPENSSH PRIVATE KEY}-----
+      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
+      AwQFBg==
+      -----END {OPENSSH PRIVATE KEY}-----
